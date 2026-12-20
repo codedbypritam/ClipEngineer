@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "video-narrative-bridge": {
+      "command": "/mnt/Pritam/Programming/MONY/ClipEngineer/venv/bin/python",
+      "args": ["/mnt/Pritam/Programming/MONY/ClipEngineer/video_bridge_mcp.py"]
+    }
+  }
+}
